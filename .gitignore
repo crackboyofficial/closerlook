@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+x64/
+x86/
+
+# Temporary files
+*.tmp
+*.log
