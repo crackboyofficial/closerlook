@@ -29,32 +29,12 @@ A lightweight Windows C++ CLI tool for checking binary file hashes (SHA-256, SHA
 ## Build
 
 ```bat
-g++ -std=c++17 -O2 -mconsole closerlook.cpp -lwinhttp -o closerlook.exe
-
+g++ -std=c++17 -O2 -mconsole closerlook.cpp -lwinhttp -lbcrypt -o closerlook.exe
 ```
 
 ## Usage
 
-**1. Set your API key (one-time setup):**
-
-```bat
-closerlook.exe --set-key YOUR_AUTH_KEY
-
-```
-
-**2. Check a hash:**
-
-```bat
-closerlook.exe 09871f20064bf8a5f5c7e65a2c8a67ed12fae8177ce7f55a4097265d77f6bb06
-
-```
-
-Or run with no arguments to enter the hash interactively:
-
-```bat
-closerlook.exe
-
-```
+Run closerlook.exe
 
 ## Exit Codes
 
