@@ -63,7 +63,3 @@ closerlook.exe
 | `0` | Clean / Unknown (hash not found on MalwareBazaar) |
 | `1` | Error (missing key, invalid input, or network failure) |
 | `2` | Flagged (known malware match on MalwareBazaar) |
-
-```
-
-```
