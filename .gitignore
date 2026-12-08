@@ -18,6 +18,3 @@ x86/
 # Temporary files
 *.tmp
 *.logd
-
-#text files
-*.txt

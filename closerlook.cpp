@@ -4,6 +4,7 @@
 #include "logo.hpp"
 #include "MalwareScanner.hpp"
 #include "PersistenceAudit.hpp"
+#include "ProcessScanner.hpp"
 
 int main() {
 	Logo::Printlogo();
@@ -12,6 +13,7 @@ int main() {
 		std::cout << "\033[93m=====================[ CloserLook ]=====================\033[0m\n"
 		<< "  [1] Malware Scanner\n"
 		<< "  [2] Startup / Persistence Audit\n"
+		<< "  [3] Running Process Scan\n"
 		<< "  [0] Exit\n"
 		<< "Select module: ";
 		
@@ -24,10 +26,13 @@ int main() {
 		} else if (choice == "2") {
 			PersistenceAudit audit;
 			audit.run();
+		} else if (choice == "3") {
+			ProcessScanner procs;
+			procs.run();
 		} else if (choice == "0") {
 			break;
 		} else {
-			std::cout << "\033[91m[!] Invalid option. Choose 0-2.\033[0m\n";
+			std::cout << "\033[91m[!] Invalid option. Choose 0-3.\033[0m\n";
 		}
 	}
 	return 0;
